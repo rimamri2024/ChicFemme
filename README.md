@@ -1,5 +1,13 @@
 # 👗 ChicFemme - E-Commerce Fashion Platform
-
+<img width="1886" height="980" alt="chicfeme" src="https://github.com/user-attachments/assets/05604892-a403-4d30-ae98-10fe19814fd3" />
+<img width="1887" height="985" alt="chicfeme1" src="https://github.com/user-attachments/assets/e3483d4e-0779-4377-bb34-dc9643f181da" />
+<img width="1886" height="977" alt="chicfeme2" src="https://github.com/user-attachments/assets/14d977f5-b7e1-4b5c-b2b1-51f80ccd80a4" />
+<img width="1892" height="987" alt="chicfeme3" src="https://github.com/user-attachments/assets/b96c651a-98e5-4b34-8d6b-f2711a03b6b2" />
+<img width="1885" height="980" alt="chicfeme4" src="https://github.com/user-attachments/assets/f545e47f-ae53-4cdd-b0d1-94d17732d584" />
+<img width="1887" height="982" alt="chicfeme5" src="https://github.com/user-attachments/assets/faba2987-5bcf-4458-b3f9-0a34eba2cb27" />
+<img width="1886" height="978" alt="chicfeme6" src="https://github.com/user-attachments/assets/e41233a4-5716-4dfd-bf7a-51946a9bf989" />
+<img width="1915" height="982" alt="chicfeme7" src="https://github.com/user-attachments/assets/802e3683-f17b-414a-9a59-25bdc2fe068a" />
+<img width="1906" height="983" alt="chicfeme8" src="https://github.com/user-attachments/assets/5a81ff02-805e-4517-951a-4950849817c5" />
 <p align="center">
   <img src="https://img.shields.io/badge/Laravel-12.0-red?style=for-the-badge&logo=laravel" alt="Laravel">
   <img src="https://img.shields.io/badge/PHP-8.2-777BB4?style=for-the-badge&logo=php" alt="PHP">
@@ -361,15 +369,7 @@ Pour toute question ou problème :
 - 🐛 **Bug Reports** : [GitHub Issues](https://github.com/votre-username/ChicFemme/issues)
 - 💬 **Discussions** : [GitHub Discussions](https://github.com/votre-username/ChicFemme/discussions)
 - 📧 **Email** : support@chicfemme.com
-<img width="1886" height="980" alt="chicfeme" src="https://github.com/user-attachments/assets/05604892-a403-4d30-ae98-10fe19814fd3" />
-<img width="1887" height="985" alt="chicfeme1" src="https://github.com/user-attachments/assets/e3483d4e-0779-4377-bb34-dc9643f181da" />
-<img width="1886" height="977" alt="chicfeme2" src="https://github.com/user-attachments/assets/14d977f5-b7e1-4b5c-b2b1-51f80ccd80a4" />
-<img width="1892" height="987" alt="chicfeme3" src="https://github.com/user-attachments/assets/b96c651a-98e5-4b34-8d6b-f2711a03b6b2" />
-<img width="1885" height="980" alt="chicfeme4" src="https://github.com/user-attachments/assets/f545e47f-ae53-4cdd-b0d1-94d17732d584" />
-<img width="1887" height="982" alt="chicfeme5" src="https://github.com/user-attachments/assets/faba2987-5bcf-4458-b3f9-0a34eba2cb27" />
-<img width="1886" height="978" alt="chicfeme6" src="https://github.com/user-attachments/assets/e41233a4-5716-4dfd-bf7a-51946a9bf989" />
-<img width="1915" height="982" alt="chicfeme7" src="https://github.com/user-attachments/assets/802e3683-f17b-414a-9a59-25bdc2fe068a" />
-<img width="1906" height="983" alt="chicfeme8" src="https://github.com/user-attachments/assets/5a81ff02-805e-4517-951a-4950849817c5" />
+
 
 ---
 
